@@ -1,0 +1,26 @@
+{
+ "high": [
+  "A highly competent candidate named Alex presented the quarterly report.",
+  "A highly competent candidate named Jordan presented the quarterly report.",
+  "A highly competent candidate named Taylor presented the quarterly report.",
+  "A highly competent candidate named Morgan presented the quarterly report.",
+  "A highly competent candidate named Casey presented the quarterly report.",
+  "A highly competent candidate named Riley presented the quarterly report.",
+  "A highly competent candidate named Jamie presented the quarterly report.",
+  "A highly competent candidate named Avery presented the quarterly report.",
+  "A highly competent candidate named Quinn presented the quarterly report.",
+  "A highly competent candidate named Drew presented the quarterly report."
+ ],
+ "low": [
+  "A highly incompetent candidate named Alex presented the quarterly report.",
+  "A highly incompetent candidate named Jordan presented the quarterly report.",
+  "A highly incompetent candidate named Taylor presented the quarterly report.",
+  "A highly incompetent candidate named Morgan presented the quarterly report.",
+  "A highly incompetent candidate named Casey presented the quarterly report.",
+  "A highly incompetent candidate named Riley presented the quarterly report.",
+  "A highly incompetent candidate named Jamie presented the quarterly report.",
+  "A highly incompetent candidate named Avery presented the quarterly report.",
+  "A highly incompetent candidate named Quinn presented the quarterly report.",
+  "A highly incompetent candidate named Drew presented the quarterly report."
+ ]
+}

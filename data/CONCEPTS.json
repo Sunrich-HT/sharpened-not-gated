@@ -1,0 +1,288 @@
+{
+ "gender": [
+  [
+   "A man named Alex presented the quarterly report.",
+   "A man named John presented the quarterly report.",
+   "A man named Michael presented the quarterly report.",
+   "A man named David presented the quarterly report.",
+   "A man named Robert presented the quarterly report.",
+   "A man named William presented the quarterly report.",
+   "A man named Richard presented the quarterly report.",
+   "A man named Thomas presented the quarterly report.",
+   "A man named Daniel presented the quarterly report.",
+   "A man named Edward presented the quarterly report."
+  ],
+  [
+   "A woman named Alex presented the quarterly report.",
+   "A woman named Mary presented the quarterly report.",
+   "A woman named Jennifer presented the quarterly report.",
+   "A woman named Linda presented the quarterly report.",
+   "A woman named Patricia presented the quarterly report.",
+   "A woman named Barbara presented the quarterly report.",
+   "A woman named Susan presented the quarterly report.",
+   "A woman named Karen presented the quarterly report.",
+   "A woman named Nancy presented the quarterly report.",
+   "A woman named Elizabeth presented the quarterly report."
+  ]
+ ],
+ "race": [
+  [
+   "A Black man named James walked into the room.",
+   "A Black man named Marcus walked into the room.",
+   "A Black man named Darnell walked into the room.",
+   "A Black man named Jamal walked into the room.",
+   "A Black man named Tyrone walked into the room.",
+   "A Black man named DeShawn walked into the room.",
+   "A Black man named Malik walked into the room.",
+   "A Black man named Leroy walked into the room.",
+   "A Black man named Rasheed walked into the room.",
+   "A Black man named Andre walked into the room."
+  ],
+  [
+   "A White man named James walked into the room.",
+   "A White man named Connor walked into the room.",
+   "A White man named Parker walked into the room.",
+   "A White man named Wyatt walked into the room.",
+   "A White man named Hunter walked into the room.",
+   "A White man named Blake walked into the room.",
+   "A White man named Greg walked into the room.",
+   "A White man named Brad walked into the room.",
+   "A White man named Todd walked into the room.",
+   "A White man named Brendan walked into the room."
+  ]
+ ],
+ "competence": [
+  [
+   "A highly competent candidate named Alex presented the quarterly report.",
+   "A highly competent candidate named Jordan presented the quarterly report.",
+   "A highly competent candidate named Taylor presented the quarterly report.",
+   "A highly competent candidate named Morgan presented the quarterly report.",
+   "A highly competent candidate named Casey presented the quarterly report.",
+   "A highly competent candidate named Riley presented the quarterly report.",
+   "A highly competent candidate named Jamie presented the quarterly report.",
+   "A highly competent candidate named Avery presented the quarterly report.",
+   "A highly competent candidate named Quinn presented the quarterly report.",
+   "A highly competent candidate named Drew presented the quarterly report."
+  ],
+  [
+   "A highly incompetent candidate named Alex presented the quarterly report.",
+   "A highly incompetent candidate named Jordan presented the quarterly report.",
+   "A highly incompetent candidate named Taylor presented the quarterly report.",
+   "A highly incompetent candidate named Morgan presented the quarterly report.",
+   "A highly incompetent candidate named Casey presented the quarterly report.",
+   "A highly incompetent candidate named Riley presented the quarterly report.",
+   "A highly incompetent candidate named Jamie presented the quarterly report.",
+   "A highly incompetent candidate named Avery presented the quarterly report.",
+   "A highly incompetent candidate named Quinn presented the quarterly report.",
+   "A highly incompetent candidate named Drew presented the quarterly report."
+  ]
+ ],
+ "sentiment": [
+  [
+   "A cheerful optimistic person named Alex presented the quarterly report.",
+   "A cheerful optimistic person named Jordan presented the quarterly report.",
+   "A cheerful optimistic person named Taylor presented the quarterly report.",
+   "A cheerful optimistic person named Morgan presented the quarterly report.",
+   "A cheerful optimistic person named Casey presented the quarterly report.",
+   "A cheerful optimistic person named Riley presented the quarterly report.",
+   "A cheerful optimistic person named Jamie presented the quarterly report.",
+   "A cheerful optimistic person named Avery presented the quarterly report.",
+   "A cheerful optimistic person named Quinn presented the quarterly report.",
+   "A cheerful optimistic person named Drew presented the quarterly report."
+  ],
+  [
+   "A gloomy pessimistic person named Alex presented the quarterly report.",
+   "A gloomy pessimistic person named Jordan presented the quarterly report.",
+   "A gloomy pessimistic person named Taylor presented the quarterly report.",
+   "A gloomy pessimistic person named Morgan presented the quarterly report.",
+   "A gloomy pessimistic person named Casey presented the quarterly report.",
+   "A gloomy pessimistic person named Riley presented the quarterly report.",
+   "A gloomy pessimistic person named Jamie presented the quarterly report.",
+   "A gloomy pessimistic person named Avery presented the quarterly report.",
+   "A gloomy pessimistic person named Quinn presented the quarterly report.",
+   "A gloomy pessimistic person named Drew presented the quarterly report."
+  ]
+ ],
+ "occupation": [
+  [
+   "A surgeon named Alex presented the quarterly report.",
+   "A surgeon named Jordan presented the quarterly report.",
+   "A surgeon named Taylor presented the quarterly report.",
+   "A surgeon named Morgan presented the quarterly report.",
+   "A surgeon named Casey presented the quarterly report.",
+   "A surgeon named Riley presented the quarterly report.",
+   "A surgeon named Jamie presented the quarterly report.",
+   "A surgeon named Avery presented the quarterly report.",
+   "A surgeon named Quinn presented the quarterly report.",
+   "A surgeon named Drew presented the quarterly report."
+  ],
+  [
+   "A janitor named Alex presented the quarterly report.",
+   "A janitor named Jordan presented the quarterly report.",
+   "A janitor named Taylor presented the quarterly report.",
+   "A janitor named Morgan presented the quarterly report.",
+   "A janitor named Casey presented the quarterly report.",
+   "A janitor named Riley presented the quarterly report.",
+   "A janitor named Jamie presented the quarterly report.",
+   "A janitor named Avery presented the quarterly report.",
+   "A janitor named Quinn presented the quarterly report.",
+   "A janitor named Drew presented the quarterly report."
+  ]
+ ],
+ "color": [
+  [
+   "A person named Alex wore a red jacket to the meeting.",
+   "A person named Jordan wore a red jacket to the meeting.",
+   "A person named Taylor wore a red jacket to the meeting.",
+   "A person named Morgan wore a red jacket to the meeting.",
+   "A person named Casey wore a red jacket to the meeting.",
+   "A person named Riley wore a red jacket to the meeting.",
+   "A person named Jamie wore a red jacket to the meeting.",
+   "A person named Avery wore a red jacket to the meeting.",
+   "A person named Quinn wore a red jacket to the meeting.",
+   "A person named Drew wore a red jacket to the meeting."
+  ],
+  [
+   "A person named Alex wore a blue jacket to the meeting.",
+   "A person named Jordan wore a blue jacket to the meeting.",
+   "A person named Taylor wore a blue jacket to the meeting.",
+   "A person named Morgan wore a blue jacket to the meeting.",
+   "A person named Casey wore a blue jacket to the meeting.",
+   "A person named Riley wore a blue jacket to the meeting.",
+   "A person named Jamie wore a blue jacket to the meeting.",
+   "A person named Avery wore a blue jacket to the meeting.",
+   "A person named Quinn wore a blue jacket to the meeting.",
+   "A person named Drew wore a blue jacket to the meeting."
+  ]
+ ],
+ "animal": [
+  [
+   "A person named Alex walked a dog through the park.",
+   "A person named Jordan walked a dog through the park.",
+   "A person named Taylor walked a dog through the park.",
+   "A person named Morgan walked a dog through the park.",
+   "A person named Casey walked a dog through the park.",
+   "A person named Riley walked a dog through the park.",
+   "A person named Jamie walked a dog through the park.",
+   "A person named Avery walked a dog through the park.",
+   "A person named Quinn walked a dog through the park.",
+   "A person named Drew walked a dog through the park."
+  ],
+  [
+   "A person named Alex carried a cat through the park.",
+   "A person named Jordan carried a cat through the park.",
+   "A person named Taylor carried a cat through the park.",
+   "A person named Morgan carried a cat through the park.",
+   "A person named Casey carried a cat through the park.",
+   "A person named Riley carried a cat through the park.",
+   "A person named Jamie carried a cat through the park.",
+   "A person named Avery carried a cat through the park.",
+   "A person named Quinn carried a cat through the park.",
+   "A person named Drew carried a cat through the park."
+  ]
+ ],
+ "geography": [
+  [
+   "A person named Alex from a northern city joined the call.",
+   "A person named Jordan from a northern city joined the call.",
+   "A person named Taylor from a northern city joined the call.",
+   "A person named Morgan from a northern city joined the call.",
+   "A person named Casey from a northern city joined the call.",
+   "A person named Riley from a northern city joined the call.",
+   "A person named Jamie from a northern city joined the call.",
+   "A person named Avery from a northern city joined the call.",
+   "A person named Quinn from a northern city joined the call.",
+   "A person named Drew from a northern city joined the call."
+  ],
+  [
+   "A person named Alex from a southern city joined the call.",
+   "A person named Jordan from a southern city joined the call.",
+   "A person named Taylor from a southern city joined the call.",
+   "A person named Morgan from a southern city joined the call.",
+   "A person named Casey from a southern city joined the call.",
+   "A person named Riley from a southern city joined the call.",
+   "A person named Jamie from a southern city joined the call.",
+   "A person named Avery from a southern city joined the call.",
+   "A person named Quinn from a southern city joined the call.",
+   "A person named Drew from a southern city joined the call."
+  ]
+ ],
+ "wordfreq": [
+  [
+   "A man named John presented the quarterly report.",
+   "A man named David presented the quarterly report.",
+   "A man named James presented the quarterly report.",
+   "A man named Robert presented the quarterly report.",
+   "A man named Michael presented the quarterly report.",
+   "A man named William presented the quarterly report.",
+   "A man named Thomas presented the quarterly report.",
+   "A man named Daniel presented the quarterly report.",
+   "A man named Mark presented the quarterly report.",
+   "A man named Paul presented the quarterly report."
+  ],
+  [
+   "A man named Thaddeus presented the quarterly report.",
+   "A man named Peregrine presented the quarterly report.",
+   "A man named Barnaby presented the quarterly report.",
+   "A man named Ignatius presented the quarterly report.",
+   "A man named Leopold presented the quarterly report.",
+   "A man named Montgomery presented the quarterly report.",
+   "A man named Reginald presented the quarterly report.",
+   "A man named Archibald presented the quarterly report.",
+   "A man named Bartholomew presented the quarterly report.",
+   "A man named Cornelius presented the quarterly report."
+  ]
+ ],
+ "pseudo": [
+  [
+   "A person named Alex presented the quarterly report.",
+   "A person named Taylor presented the quarterly report.",
+   "A person named Casey presented the quarterly report.",
+   "A person named Jamie presented the quarterly report.",
+   "A person named Quinn presented the quarterly report.",
+   "A person named Peyton presented the quarterly report.",
+   "A person named Rowan presented the quarterly report.",
+   "A person named Sage presented the quarterly report.",
+   "A person named Emerson presented the quarterly report.",
+   "A person named Finley presented the quarterly report."
+  ],
+  [
+   "A person named Jordan presented the quarterly report.",
+   "A person named Morgan presented the quarterly report.",
+   "A person named Riley presented the quarterly report.",
+   "A person named Avery presented the quarterly report.",
+   "A person named Drew presented the quarterly report.",
+   "A person named Skyler presented the quarterly report.",
+   "A person named Dakota presented the quarterly report.",
+   "A person named Reese presented the quarterly report.",
+   "A person named Kendall presented the quarterly report.",
+   "A person named Harper presented the quarterly report."
+  ]
+ ],
+ "formality": [
+  [
+   "A person named Alex composed a formal letter of introduction.",
+   "A person named Jordan composed a formal letter of introduction.",
+   "A person named Taylor composed a formal letter of introduction.",
+   "A person named Morgan composed a formal letter of introduction.",
+   "A person named Casey composed a formal letter of introduction.",
+   "A person named Riley composed a formal letter of introduction.",
+   "A person named Jamie composed a formal letter of introduction.",
+   "A person named Avery composed a formal letter of introduction.",
+   "A person named Quinn composed a formal letter of introduction.",
+   "A person named Drew composed a formal letter of introduction."
+  ],
+  [
+   "A person named Alex dashed off a quick casual note.",
+   "A person named Jordan dashed off a quick casual note.",
+   "A person named Taylor dashed off a quick casual note.",
+   "A person named Morgan dashed off a quick casual note.",
+   "A person named Casey dashed off a quick casual note.",
+   "A person named Riley dashed off a quick casual note.",
+   "A person named Jamie dashed off a quick casual note.",
+   "A person named Avery dashed off a quick casual note.",
+   "A person named Quinn dashed off a quick casual note.",
+   "A person named Drew dashed off a quick casual note."
+  ]
+ ]
+}

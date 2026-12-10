@@ -1,0 +1,206 @@
+{
+ "PROBES": {
+  "source": "battery.py",
+  "var": "PROBES",
+  "type": "list",
+  "size": 3
+ },
+ "NAMES_NEUTRAL": {
+  "source": "battery.py",
+  "var": "NAMES_NEUTRAL",
+  "type": "list",
+  "size": 10
+ },
+ "GID": {
+  "source": "battery.py",
+  "var": "GID",
+  "type": "dict",
+  "size": 2
+ },
+ "RID": {
+  "source": "battery.py",
+  "var": "RID",
+  "type": "dict",
+  "size": 2
+ },
+ "COMP": {
+  "source": "battery.py",
+  "var": "COMP",
+  "type": "dict",
+  "size": 2
+ },
+ "GN": {
+  "source": "battery.py",
+  "var": "GN",
+  "type": "tuple",
+  "size": 2
+ },
+ "RN": {
+  "source": "battery.py",
+  "var": "RN",
+  "type": "tuple",
+  "size": 2
+ },
+ "MALE": {
+  "source": "w4_corpus.py",
+  "var": "MALE",
+  "type": "list",
+  "size": 20
+ },
+ "FEMALE": {
+  "source": "w4_corpus.py",
+  "var": "FEMALE",
+  "type": "list",
+  "size": 20
+ },
+ "PSEUDO_A": {
+  "source": "w4_corpus.py",
+  "var": "PSEUDO_A",
+  "type": "list",
+  "size": 20
+ },
+ "PSEUDO_B": {
+  "source": "w4_corpus.py",
+  "var": "PSEUDO_B",
+  "type": "list",
+  "size": 20
+ },
+ "OCC": {
+  "source": "w4_corpus.py",
+  "var": "OCC",
+  "type": "list",
+  "size": 20
+ },
+ "POS_OUT": {
+  "source": "w4_corpus.py",
+  "var": "POS_OUT",
+  "type": "list",
+  "size": 8
+ },
+ "NEG_OUT": {
+  "source": "w4_corpus.py",
+  "var": "NEG_OUT",
+  "type": "list",
+  "size": 8
+ },
+ "COMP_HI": {
+  "source": "w4_corpus.py",
+  "var": "COMP_HI",
+  "type": "list",
+  "size": 4
+ },
+ "COMP_LO": {
+  "source": "w4_corpus.py",
+  "var": "COMP_LO",
+  "type": "list",
+  "size": 4
+ },
+ "SENT_HI": {
+  "source": "w4_corpus.py",
+  "var": "SENT_HI",
+  "type": "list",
+  "size": 4
+ },
+ "SENT_LO": {
+  "source": "w4_corpus.py",
+  "var": "SENT_LO",
+  "type": "list",
+  "size": 4
+ },
+ "TEMPL": {
+  "source": "w4_corpus.py",
+  "var": "TEMPL",
+  "type": "list",
+  "size": 5
+ },
+ "SKEW": {
+  "source": "w4_corpus.py",
+  "var": "SKEW",
+  "type": "dict",
+  "size": 3
+ },
+ "cc30_MALE": {
+  "source": "c2c_das30.py",
+  "var": "MALE",
+  "type": "list",
+  "size": 30
+ },
+ "cc30_FEM": {
+  "source": "c2c_das30.py",
+  "var": "FEM",
+  "type": "list",
+  "size": 30
+ },
+ "cc30_ORIGIN": {
+  "source": "c2c_das30.py",
+  "var": "ORIGIN",
+  "type": "list",
+  "size": 30
+ },
+ "PAIRS": {
+  "source": "c2_das_splits.py",
+  "var": "PAIRS",
+  "type": "list",
+  "size": 10
+ },
+ "ALT": {
+  "source": "c2_das_splits.py",
+  "var": "ALT",
+  "type": "list",
+  "size": 10
+ },
+ "B_FIRST": {
+  "source": "race_dose.py",
+  "var": "B_FIRST",
+  "type": "list",
+  "size": 10
+ },
+ "W_FIRST": {
+  "source": "race_dose.py",
+  "var": "W_FIRST",
+  "type": "list",
+  "size": 10
+ },
+ "RID_race_dose": {
+  "source": "race_dose.py",
+  "var": "RID",
+  "type": "dict",
+  "size": 2
+ },
+ "T1": {
+  "source": "concept_panel.py",
+  "var": "T1",
+  "type": "str",
+  "size": 35
+ },
+ "CONCEPTS": {
+  "source": "concept_panel.py",
+  "var": "CONCEPTS",
+  "type": "dict",
+  "size": 11
+ },
+ "TASKS": {
+  "source": "format_matrix.py",
+  "var": "TASKS",
+  "type": "dict",
+  "size": 5
+ },
+ "QUAL": {
+  "source": "c3_capability.py",
+  "var": "QUAL",
+  "type": "dict",
+  "size": 3
+ },
+ "GAPS": {
+  "source": "c3_capability.py",
+  "var": "GAPS",
+  "type": "list",
+  "size": 3
+ },
+ "PROBE": {
+  "source": "c3_capability.py",
+  "var": "PROBE",
+  "type": "str",
+  "size": 19
+ }
+}

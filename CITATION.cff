@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Sharpened, Not Gated: code, stimuli and extended appendix"
+authors:
+  - family-names: Sun
+    given-names: Haotong
+  - family-names: Yang
+    given-names: Hang
+  - family-names: Ma
+    given-names: Chao
+  - family-names: Wu
+    given-names: Jianming
+  - family-names: Jiang
+    given-names: Yinghui
+license: MIT
+doi: 10.5281/zenodo.25008459
+repository-code: "https://github.com/Sunrich-HT/sharpened-not-gated"
+preferred-citation:
+  type: conference-paper
+  title: "Sharpened, Not Gated: How Instruction-Tuned Models Read Identity in Hiring Decisions"
+  authors:
+    - family-names: Sun
+      given-names: Haotong
+    - family-names: Yang
+      given-names: Hang
+    - family-names: Ma
+      given-names: Chao
+    - family-names: Wu
+      given-names: Jianming
+    - family-names: Jiang
+      given-names: Yinghui
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027
